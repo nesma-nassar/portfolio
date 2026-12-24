@@ -47,6 +47,8 @@ export const profile = {
     'I’m a Computer Science student passionate about technology, continuous learning, and exploring how software and intelligent systems can solve meaningful real-world problems.',
     'I’m interested in Software Development, Artificial Intelligence, Data Science, and Bioinformatics, and I’m constantly working to expand my knowledge through projects, technical activities, and collaborative experiences.',
   ],
+  mission:
+    'My personal mission is to continuously learn, explore different areas of technology, and build meaningful solutions that can positively impact people’s lives.',
   cvPath: 'cv/Nesma-Mohamed-Abdellatif-CV.pdf',
 };
 

@@ -10,36 +10,76 @@
     html { scroll-behavior: auto; }
   }
   body {
-    @apply bg-cream text-ink font-sans antialiased;
+    @apply bg-cream font-sans text-ink antialiased;
     text-rendering: optimizeLegibility;
   }
-  section[id] { scroll-margin-top: 92px; }
-  ::selection { @apply bg-navy-900 text-cream; }
-  :focus-visible { outline: 2px solid #7FA8C9; outline-offset: 3px; border-radius: 2px; }
+  section[id] { scroll-margin-top: 76px; }
+  ::selection { @apply bg-mist text-navy-900; }
+  :focus-visible { outline: 2px solid #7FA8C9; outline-offset: 3px; border-radius: 4px; }
 }
 
 @layer components {
-  .kicker {
-    @apply font-mono text-[11px] uppercase tracking-kicker text-muted;
+  .shell { @apply mx-auto w-full max-w-shell px-5 sm:px-8; }
+  .sec { @apply py-16 sm:py-20 lg:py-24; }
+
+  .eyebrow { @apply text-[11px] font-bold uppercase tracking-[0.2em]; }
+
+  .title {
+    @apply font-serif text-[clamp(1.85rem,4vw,2.9rem)] font-extrabold uppercase leading-[1.02] tracking-[-0.005em];
   }
+
+  .brush {
+    position: relative;
+    display: inline-block;
+    padding: 0.04em 0.3em 0.12em;
+    z-index: 0;
+  }
+  .brush::before {
+    content: '';
+    position: absolute;
+    inset: 0.1em -0.12em 0.02em -0.12em;
+    background: #DCD5C3;
+    border-radius: 12px 22px 10px 26px;
+    transform: rotate(-1.2deg) skewX(-4deg);
+    z-index: -1;
+  }
+
+  .card { @apply rounded-2xl border-2 border-navy-900 bg-white; }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-navy-900 px-5 py-3 text-[15px] font-bold leading-none shadow-hardSm transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:shadow-hard active:translate-x-0 active:translate-y-0 active:shadow-none;
+  }
+  .btn-primary { @apply bg-mist text-navy-900; }
+  .btn-light { @apply bg-cream text-navy-900; }
+  .btn-dark { @apply bg-navy-900 text-cream shadow-deepSm hover:shadow-deep; }
+
+  .btn-onDark {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-cream px-5 py-3 text-[15px] font-bold leading-none transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px];
+    box-shadow: 3px 4px 0 0 #050E1A;
+  }
+  .btn-onDark:hover { box-shadow: 6px 7px 0 0 #050E1A; }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-navy-900 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em];
+  }
+  .chip-soft { @apply border-navy-900/25 text-navy-800/80; }
+
+  .link-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-navy-900 bg-white px-3 py-1 text-[12px] font-bold transition-colors hover:bg-mist;
+  }
+
   .reveal {
     opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.75s cubic-bezier(0.22, 0.61, 0.36, 1), transform 0.75s cubic-bezier(0.22, 0.61, 0.36, 1);
+    transform: translateY(16px);
+    transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
   }
-  .reveal.is-visible {
-    opacity: 1;
-    transform: none;
-  }
+  .reveal.is-visible { opacity: 1; transform: none; }
+
   @media (prefers-reduced-motion: reduce) {
     .reveal { opacity: 1; transform: none; transition: none; }
   }
-  .underline-sweep {
-    background-image: linear-gradient(currentColor, currentColor);
-    background-size: 0% 1px;
-    background-repeat: no-repeat;
-    background-position: 0 100%;
-    transition: background-size 0.35s ease;
+
+  .dropcap::first-letter {
+    @apply float-left mr-3 mt-1 font-serif text-[3.2rem] font-extrabold leading-[0.78] text-navy-900;
   }
-  .underline-sweep:hover { background-size: 100% 1px; }
 }

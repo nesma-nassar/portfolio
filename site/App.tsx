@@ -21,7 +21,7 @@ import {
 function IconLinkedIn(props: SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
-      <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6.5 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.65c0-1.35-.03-3.1-1.9-3.1-1.9 0-2.2 1.47-2.2 2.99V21h-4V9Z" />
+      <path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM2.4 9.4h5.16V21H2.4V9.4Zm7.7 0h4.95v1.58h.07c.69-1.24 2.37-1.9 4.06-1.9 4.34 0 5.14 2.68 5.14 6.17V21h-5.15v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21H10.1V9.4Z" />
     </svg>
   );
 }
@@ -29,48 +29,81 @@ function IconLinkedIn(props: SVGProps<SVGSVGElement>) {
 function IconGitHub(props: SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
-      <path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.2c-3.34.72-4.04-1.5-4.04-1.5-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.21.69.83.58A12 12 0 0 0 12 .5Z" />
+      <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.88 1.52 2.31 1.08 2.87.82.09-.64.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.4 9.4 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
     </svg>
   );
 }
 
 function IconArrow(props: SVGProps<SVGSVGElement>) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" {...props}>
-      <path d="M6 18 18 6M9 6h9v9" strokeLinecap="round" strokeLinejoin="round" />
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M7 17 17 7M9 7h8v8" />
     </svg>
   );
 }
 
 function IconDownload(props: SVGProps<SVGSVGElement>) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" {...props}>
-      <path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14" strokeLinecap="round" strokeLinejoin="round" />
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14" />
     </svg>
   );
 }
 
-function IconMenu(props: SVGProps<SVGSVGElement>) {
+function IconMail(props: SVGProps<SVGSVGElement>) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" {...props}>
-      <path d="M4 7h16M4 12h16M4 17h16" strokeLinecap="round" />
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <rect x="3" y="5" width="18" height="14" rx="2.5" />
+      <path d="m4 7 8 6 8-6" />
     </svg>
   );
 }
 
-function IconClose(props: SVGProps<SVGSVGElement>) {
+function IconMenu({ open }: { open: boolean }) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" {...props}>
-      <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true" className="h-5 w-5">
+      {open ? <path d="M6 6l12 12M18 6 6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
     </svg>
   );
 }
 
-/* ------------------------------------------------------------- utilities */
+/* Decorative cluster: waveform, helix, brackets, nodes. Hand-drawn feel. */
+function HeroDoodle() {
+  return (
+    <svg viewBox="0 0 480 420" className="h-auto w-full max-w-[440px]" fill="none" aria-hidden="true">
+      <g stroke="#F8F5EE" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="26" y="46" width="196" height="132" rx="16" transform="rotate(-6 26 46)" />
+        <path d="M54 128c10-42 20 42 30 0s20-62 30 0 20 30 30 0 20-52 30 0" />
+        <path d="M52 74h44" />
+        <path d="M226 40c-22 30 22 46 0 76s22 46 0 76" />
+        <path d="M296 40c22 30-22 46 0 76s-22 46 0 76" />
+        <path d="M226 78h70M226 154h70" />
+        <path d="M60 258 44 274l16 16M104 258l16 16-16 16M82 256v40" />
+        <circle cx="372" cy="268" r="46" />
+        <path d="M372 222c-20 16-20 76 0 92M372 222c20 16 20 76 0 92M326 268h92" />
+        <path d="M372 314v22" />
+        <path d="M150 330h74M187 294v72" />
+        <path d="M300 120l24 24M324 120l-24 24" />
+      </g>
+      <g fill="#A9C3DA">
+        <circle cx="424" cy="96" r="9" />
+        <circle cx="252" cy="352" r="7" />
+        <circle cx="112" cy="196" r="6" />
+        <path d="M430 344l7 19 19 7-19 7-7 19-7-19-19-7 19-7z" />
+        <path d="M60 20l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" />
+      </g>
+      <g fill="#0A1A2F" stroke="#F8F5EE" strokeWidth="2.6">
+        <circle cx="436" cy="196" r="17" />
+      </g>
+      <path d="M436 187v18M427 196h18" stroke="#F8F5EE" strokeWidth="2.6" strokeLinecap="round" />
+    </svg>
+  );
+}
 
-function Reveal({ children, className = '', delay = 0 }: { children: ReactNode; className?: string; delay?: number }) {
-  const ref = useRef<HTMLDivElement>(null);
+/* -------------------------------------------------------------- utilities */
 
+function Reveal({ children, delay = 0, className = '' }: { children: ReactNode; delay?: number; className?: string }) {
+  const ref = useRef<HTMLDivElement | null>(null);
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
@@ -78,34 +111,36 @@ function Reveal({ children, className = '', delay = 0 }: { children: ReactNode; 
       el.classList.add('is-visible');
       return;
     }
-    const observer = new IntersectionObserver(
+    const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             el.classList.add('is-visible');
-            observer.unobserve(el);
+            io.unobserve(el);
           }
         });
       },
-      { rootMargin: '0px 0px -6% 0px', threshold: 0.08 },
+      { rootMargin: '0px 0px -8% 0px', threshold: 0.05 },
     );
-    observer.observe(el);
-    return () => observer.disconnect();
+    io.observe(el);
+    return () => io.disconnect();
   }, []);
-
   return (
-    <div ref={ref} className={`reveal ${className}`} style={delay ? { transitionDelay: `${delay}ms` } : undefined}>
+    <div ref={ref} className={`reveal ${className}`} style={{ transitionDelay: `${delay}ms` }}>
       {children}
     </div>
   );
 }
 
-function SectionHead({ number, title, lead }: { number: string; title: string; lead?: string }) {
+function SectionTitle({ children, lead, tone = 'dark' }: { children: ReactNode; lead?: string; tone?: 'dark' | 'light' }) {
   return (
-    <div className="max-w-3xl">
-      <p className="kicker">{number}</p>
-      <h2 className="mt-3 font-display text-[clamp(1.9rem,3.4vw,2.9rem)] leading-[1.1] tracking-[-0.01em]">{title}</h2>
-      {lead ? <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-muted">{lead}</p> : null}
+    <div className="mx-auto max-w-3xl text-center">
+      <h2 className={`title ${tone === 'light' ? 'text-cream' : 'text-navy-900'}`}>
+        <span className="brush">{children}</span>
+      </h2>
+      {lead ? (
+        <p className={`mx-auto mt-5 max-w-xl text-[14.5px] leading-relaxed ${tone === 'light' ? 'text-cream/70' : 'text-muted'}`}>{lead}</p>
+      ) : null}
     </div>
   );
 }
@@ -114,95 +149,55 @@ function SectionHead({ number, title, lead }: { number: string; title: string; l
 
 function SiteNav() {
   const [open, setOpen] = useState(false);
-
-  useEffect(() => {
-    document.body.style.overflow = open ? 'hidden' : '';
-    return () => {
-      document.body.style.overflow = '';
-    };
-  }, [open]);
-
   return (
-    <header className="sticky top-0 z-50 border-b border-line/80 bg-cream/85 backdrop-blur-md">
-      <div className="mx-auto flex h-[72px] max-w-shell items-center justify-between px-6">
-        <a href="#top" className="group flex items-baseline gap-2" aria-label="Back to top">
-          <span className="font-display text-[19px] leading-none tracking-tight">{profile.firstName}</span>
-          <span className="font-display text-[19px] italic leading-none text-navy-700/70">Abdellatif</span>
+    <header className="sticky top-0 z-50 border-b-2 border-navy-950 bg-navy-900 text-cream">
+      <div className="shell flex h-16 items-center justify-between gap-4">
+        <a href="#top" className="flex shrink-0 items-center gap-2.5" aria-label="Back to top">
+          <span className="grid h-9 w-9 place-items-center rounded-lg border-2 border-cream bg-mist font-display text-[15px] font-extrabold text-navy-900">N</span>
+          <span className="hidden font-display text-[15px] font-semibold tracking-tight sm:block">Nesma Abdellatif</span>
         </a>
 
-        <nav aria-label="Sections" className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-6 md:flex" aria-label="Sections">
           {nav.map((item) => (
-            <a
-              key={item.id}
-              href={`#${item.id}`}
-              className="underline-sweep text-[13.5px] text-muted transition-colors hover:text-ink"
-            >
+            <a key={item.id} href={`#${item.id}`} className="text-[13.5px] font-medium text-cream/75 transition-colors hover:text-cream">
               {item.label}
             </a>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="flex items-center gap-2">
           <a
-            href={contact.linkedin}
-            target="_blank"
-            rel="noreferrer noopener"
-            aria-label="LinkedIn"
-            className="text-muted transition-colors hover:text-ink"
+            href="#contact"
+            className="hidden rounded-lg border-2 border-cream bg-mist px-4 py-2 text-[13px] font-bold text-navy-900 transition-transform hover:-translate-y-0.5 sm:inline-flex"
           >
-            <IconLinkedIn className="h-[18px] w-[18px]" />
+            Get in touch
           </a>
-          <a
-            href={contact.github}
-            target="_blank"
-            rel="noreferrer noopener"
-            aria-label="GitHub"
-            className="text-muted transition-colors hover:text-ink"
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            className="grid h-10 w-10 place-items-center rounded-lg border-2 border-cream/60 text-cream md:hidden"
+            aria-expanded={open}
+            aria-label={open ? 'Close menu' : 'Open menu'}
           >
-            <IconGitHub className="h-[18px] w-[18px]" />
-          </a>
-          <a
-            href={`mailto:${contact.primaryEmail}`}
-            className="ml-2 rounded-full border border-navy-900/20 px-4 py-2 text-[13px] font-medium transition-colors hover:border-navy-900/50 hover:bg-navy-900 hover:text-cream"
-          >
-            Email
-          </a>
+            <IconMenu open={open} />
+          </button>
         </div>
-
-        <button
-          type="button"
-          onClick={() => setOpen((value) => !value)}
-          aria-expanded={open}
-          aria-controls="mobile-menu"
-          aria-label={open ? 'Close menu' : 'Open menu'}
-          className="rounded-full border border-navy-900/15 p-2 md:hidden"
-        >
-          {open ? <IconClose className="h-5 w-5" /> : <IconMenu className="h-5 w-5" />}
-        </button>
       </div>
 
       {open ? (
-        <div id="mobile-menu" className="border-t border-line bg-cream px-6 pb-8 pt-4 md:hidden">
-          <nav aria-label="Sections" className="flex flex-col">
+        <div className="border-t border-cream/15 md:hidden">
+          <nav className="shell grid gap-1 py-4" aria-label="Sections">
             {nav.map((item) => (
               <a
                 key={item.id}
                 href={`#${item.id}`}
                 onClick={() => setOpen(false)}
-                className="border-b border-line/70 py-3.5 font-display text-xl"
+                className="rounded-lg px-2 py-2.5 text-[15px] font-medium text-cream/85 hover:bg-cream/10"
               >
                 {item.label}
               </a>
             ))}
           </nav>
-          <div className="mt-6 flex items-center gap-5">
-            <a href={contact.linkedin} target="_blank" rel="noreferrer noopener" className="flex items-center gap-2 text-sm text-muted">
-              <IconLinkedIn className="h-4 w-4" /> LinkedIn
-            </a>
-            <a href={contact.github} target="_blank" rel="noreferrer noopener" className="flex items-center gap-2 text-sm text-muted">
-              <IconGitHub className="h-4 w-4" /> GitHub
-            </a>
-          </div>
         </div>
       ) : null}
     </header>
@@ -212,94 +207,76 @@ function SiteNav() {
 /* ------------------------------------------------------------------ hero */
 
 function Hero() {
-  const rows = [
-    { label: 'University', value: profile.university },
-    { label: 'Studying', value: 'BSc Computer Science, second year' },
-    { label: 'Focus', value: 'Software development, AI, data science, bioinformatics' },
-    { label: 'Open to', value: 'International internships, scholarships, research, hackathon teams' },
-  ];
-
   return (
-    <section id="top" className="relative overflow-hidden border-b border-line">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-[520px] bg-[radial-gradient(120%_80%_at_75%_-10%,rgba(169,195,218,0.35),transparent_60%)]"
-      />
-      <div className="relative mx-auto max-w-shell px-6 pb-20 pt-14 sm:pt-20 lg:pb-28 lg:pt-24">
-        <div className="grid items-start gap-14 lg:grid-cols-[1.42fr_0.58fr] lg:gap-16">
+    <section id="top" className="relative overflow-hidden bg-navy-900 text-cream">
+      <div className="shell grid gap-10 py-12 sm:py-14 lg:grid-cols-[1.12fr_0.88fr] lg:items-center lg:gap-8 lg:py-20">
+        <div>
           <Reveal>
-            <p className="kicker">Computer science · Innovation University, Egypt</p>
-            <h1 className="mt-6 font-display text-[clamp(2.5rem,5.6vw,4.4rem)] leading-[1.03] tracking-[-0.02em]">
-              Hello, I’m <span className="italic text-navy-800">Nesma Mohamed Abdellatif</span>.
-            </h1>
-            <p className="mt-6 font-mono text-[12px] uppercase tracking-[0.12em] text-navy-800/80">{profile.title}</p>
-            <div className="mt-7 max-w-2xl space-y-4 text-[16px] leading-[1.75] text-ink/80">
-              {profile.heroIntro.map((paragraph) => (
-                <p key={paragraph.slice(0, 24)}>{paragraph}</p>
-              ))}
-            </div>
+            <p className="eyebrow text-mist">Computer science · Innovation University, Egypt</p>
+          </Reveal>
 
-            <div className="mt-9 flex flex-wrap items-center gap-3">
-              <a
-                href="#projects"
-                className="group inline-flex items-center gap-2 rounded-full bg-navy-900 px-6 py-3 text-sm font-medium text-cream transition-colors hover:bg-navy-800"
-              >
+          <Reveal delay={60}>
+            <h1 className="mt-5 font-display font-extrabold uppercase leading-[0.9] tracking-[-0.03em]">
+              <span className="block text-[clamp(1.35rem,2.6vw,1.9rem)] tracking-[0.02em] text-cream/70">Hello, I’m</span>
+              <span className="mt-1 block text-[clamp(2.5rem,6.6vw,5rem)]">Nesma Mohamed Abdellatif</span>
+            </h1>
+          </Reveal>
+
+          <Reveal delay={120}>
+            <p className="mt-6 inline-flex max-w-full rounded-full border-2 border-cream/60 px-4 py-2 text-[10.5px] font-bold uppercase leading-tight tracking-[0.16em] text-cream sm:text-[11px]">
+              Computer Science Student | Aspiring Software Developer
+            </p>
+          </Reveal>
+
+          <Reveal delay={160}>
+            <p className="mt-6 max-w-xl text-[16px] leading-[1.65] text-cream/75">{profile.heroIntro[0]}</p>
+          </Reveal>
+
+          <Reveal delay={200}>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#projects" className="btn btn-primary">
                 Explore My Projects
-                <IconArrow className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <IconArrow className="h-4 w-4" />
               </a>
-              <a
-                href={profile.cvPath}
-                download
-                className="inline-flex items-center gap-2 rounded-full border border-navy-900/25 px-6 py-3 text-sm font-medium transition-colors hover:border-navy-900/60 hover:bg-navy-900 hover:text-cream"
-              >
+              <a href={profile.cvPath} download className="btn btn-light">
                 <IconDownload className="h-4 w-4" />
                 Download My CV
               </a>
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-medium text-muted transition-colors hover:text-ink"
-              >
-                Get In Touch
-                <IconArrow className="h-4 w-4" />
+              <a href="#contact" className="ml-1 border-b-2 border-mist/50 pb-0.5 text-[14px] font-bold text-mist transition-colors hover:border-mist">
+                Get in touch
               </a>
             </div>
+          </Reveal>
 
-            <div className="mt-9 flex items-center gap-3">
+          <Reveal delay={240}>
+            <div className="mt-8 flex items-center gap-3">
               <a
                 href={contact.linkedin}
                 target="_blank"
                 rel="noreferrer noopener"
                 aria-label="LinkedIn profile"
-                className="rounded-full border border-line p-2.5 text-navy-800 transition-colors hover:border-navy-900/40 hover:bg-navy-900 hover:text-cream"
+                className="grid h-10 w-10 place-items-center rounded-full border-2 border-cream/50 text-cream transition-colors hover:border-cream hover:bg-cream hover:text-navy-900"
               >
-                <IconLinkedIn className="h-[17px] w-[17px]" />
+                <IconLinkedIn className="h-4 w-4" />
               </a>
               <a
                 href={contact.github}
                 target="_blank"
                 rel="noreferrer noopener"
                 aria-label="GitHub profile"
-                className="rounded-full border border-line p-2.5 text-navy-800 transition-colors hover:border-navy-900/40 hover:bg-navy-900 hover:text-cream"
+                className="grid h-10 w-10 place-items-center rounded-full border-2 border-cream/50 text-cream transition-colors hover:border-cream hover:bg-cream hover:text-navy-900"
               >
-                <IconGitHub className="h-[17px] w-[17px]" />
+                <IconGitHub className="h-4 w-4" />
               </a>
             </div>
           </Reveal>
-
-          <Reveal delay={120}>
-            <aside className="rounded-2xl bg-navy-900 p-7 text-cream/85 shadow-[0_30px_60px_-40px_rgba(10,26,47,0.75)]">
-              <p className="font-mono text-[11px] uppercase tracking-kicker text-mist">At a glance</p>
-              <dl className="mt-6 space-y-5">
-                {rows.map((row) => (
-                  <div key={row.label}>
-                    <dt className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-mist/70">{row.label}</dt>
-                    <dd className="mt-1.5 text-[14px] leading-relaxed text-cream/90">{row.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            </aside>
-          </Reveal>
         </div>
+
+        <Reveal delay={160} className="hidden justify-self-end sm:block">
+          <div className="relative">
+            <HeroDoodle />
+          </div>
+        </Reveal>
       </div>
     </section>
   );
@@ -307,29 +284,58 @@ function Hero() {
 
 /* ----------------------------------------------------------------- about */
 
+const GLANCE = [
+  { label: 'University', value: 'Innovation University (IU), Egypt' },
+  { label: 'Studying', value: 'BSc Computer Science, second year' },
+  { label: 'Open to', value: 'International internships, scholarships, research, hackathon teams' },
+];
+
 function About() {
   return (
-    <section id="about" className="border-b border-line">
-      <div className="mx-auto max-w-shell px-6 py-20 lg:py-28">
-        <div className="grid gap-12 lg:grid-cols-[0.34fr_0.66fr] lg:gap-16">
-          <Reveal>
-            <SectionHead number="01" title="About" />
-          </Reveal>
-          <Reveal delay={80}>
-            <div className="space-y-5 text-[16.5px] leading-[1.78] text-ink/85">
-              {about.map((paragraph) => (
-                <p key={paragraph.slice(0, 24)}>{paragraph}</p>
-              ))}
-              <div className="pt-2">
-                <a
-                  href={profile.cvPath}
-                  download
-                  className="inline-flex items-center gap-2 border-b border-navy-900/25 pb-1 text-sm font-medium transition-colors hover:border-navy-900"
-                >
-                  <IconDownload className="h-4 w-4" />
-                  Download my CV
-                </a>
+    <section id="about" className="sec">
+      <div className="shell">
+        <Reveal>
+          <SectionTitle lead="A second-year Computer Science student, still early, and open about it.">About</SectionTitle>
+        </Reveal>
+
+        <div className="mt-12 grid gap-6 lg:grid-cols-[1.18fr_0.82fr] lg:items-start">
+          <Reveal delay={60}>
+            <div className="card p-6 shadow-hard sm:p-8">
+              <div className="space-y-4 text-[15.5px] leading-[1.72] text-ink/80">
+                {about.map((paragraph, i) => (
+                  <p key={paragraph.slice(0, 24)} className={i === 0 ? 'dropcap' : undefined}>
+                    {paragraph}
+                  </p>
+                ))}
               </div>
+              <a
+                href={profile.cvPath}
+                download
+                className="mt-6 inline-flex items-center gap-2 border-b-2 border-navy-900/30 pb-0.5 text-[14px] font-bold transition-colors hover:border-navy-900"
+              >
+                <IconDownload className="h-4 w-4" />
+                Download my CV
+              </a>
+            </div>
+          </Reveal>
+
+          <Reveal delay={120}>
+            <figure className="relative rounded-2xl border-2 border-navy-900 bg-navy-900 p-7 text-cream shadow-hardLg lg:-rotate-2">
+              <span aria-hidden="true" className="font-serif text-[3rem] leading-none text-mist">“</span>
+              <blockquote className="-mt-3 font-serif text-[19px] italic leading-snug text-cream">{profile.mission}</blockquote>
+              <figcaption className="mt-5 eyebrow text-mist">How I work</figcaption>
+            </figure>
+
+            <div className="card mt-6 p-6">
+              <p className="eyebrow text-muted">At a glance</p>
+              <dl className="mt-4 grid gap-4">
+                {GLANCE.map((row) => (
+                  <div key={row.label}>
+                    <dt className="text-[10px] font-bold uppercase tracking-[0.16em] text-muted">{row.label}</dt>
+                    <dd className="mt-1 text-[14px] font-medium leading-snug text-navy-900">{row.value}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
           </Reveal>
         </div>
@@ -342,26 +348,27 @@ function About() {
 
 function Skills() {
   return (
-    <section id="skills" className="border-b border-line bg-sand/40">
-      <div className="mx-auto max-w-shell px-6 py-20 lg:py-28">
+    <section id="skills" className="sec bg-sand">
+      <div className="shell">
         <Reveal>
-          <SectionHead number="02" title="Technical skills" lead={skillsNote} />
+          <SectionTitle lead={skillsNote}>Technical skills</SectionTitle>
         </Reveal>
+
         <div className="mt-12 grid gap-5 sm:grid-cols-2">
-          {skills.map((group, index) => (
-            <Reveal key={group.title} delay={index * 60}>
-              <div className="h-full rounded-2xl border border-line bg-cream p-6">
-                <h3 className="font-display text-xl">{group.title}</h3>
-                <ul className="mt-5 flex flex-wrap gap-2">
+          {skills.map((group, i) => (
+            <Reveal key={group.title} delay={i * 60}>
+              <div className="card h-full p-6 shadow-hard">
+                <div className="flex items-baseline justify-between gap-3">
+                  <h3 className="font-serif text-[20px] font-extrabold leading-tight text-navy-900">{group.title}</h3>
+                  <span className="eyebrow text-muted">0{i + 1}</span>
+                </div>
+                <div className="mt-4 flex flex-wrap gap-2">
                   {group.items.map((item) => (
-                    <li
-                      key={item}
-                      className="rounded-full border border-navy-900/12 bg-white/60 px-3.5 py-1.5 text-[13px] text-ink/80"
-                    >
+                    <span key={item} className="chip chip-soft normal-case tracking-normal">
                       {item}
-                    </li>
+                    </span>
                   ))}
-                </ul>
+                </div>
               </div>
             </Reveal>
           ))}
@@ -371,28 +378,117 @@ function Skills() {
   );
 }
 
+/* -------------------------------------------------------------- cut band */
+
+const BAND_CHIPS = ['Software development', 'Artificial intelligence', 'Data science', 'Bioinformatics', 'LLMs', 'Social impact'];
+
+function CutBand() {
+  return (
+    <section className="relative overflow-hidden bg-navy-900 py-14 text-cream sm:py-16">
+      <div className="shell grid items-center gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+        <Reveal>
+          <p className="eyebrow text-mist">What I keep coming back to</p>
+          <p className="mt-3 font-serif text-[clamp(2rem,4.6vw,3.4rem)] font-extrabold italic leading-[1.05] text-cream">
+            Curious by default.
+          </p>
+          <p className="mt-4 max-w-md text-[15px] leading-relaxed text-cream/70">
+            Six directions I want to know properly, not six things I claim. The list changes as the work does.
+          </p>
+        </Reveal>
+
+        <Reveal delay={100}>
+          <div className="flex flex-wrap gap-3 lg:justify-end">
+            {BAND_CHIPS.map((chip, i) => (
+              <span
+                key={chip}
+                className={`inline-flex items-center rounded-full border-2 border-navy-950 px-4 py-2 text-[13px] font-bold shadow-deepSm ${
+                  i % 3 === 0 ? 'bg-cream text-navy-900' : i % 3 === 1 ? 'bg-mist text-navy-900' : 'bg-navy-700 text-cream'
+                }`}
+                style={{ transform: `rotate(${(i % 2 === 0 ? -1 : 1) * (1.2 + i * 0.3)}deg)` }}
+              >
+                {chip}
+              </span>
+            ))}
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
 /* -------------------------------------------------------------- projects */
 
-function ProjectVisual({ monogram, comingSoon, className = '' }: { monogram: string; comingSoon?: boolean; className?: string }) {
+function ProjectArt({ id }: { id: string }) {
+  if (id === 'audio-signal-analysis') {
+    return (
+      <svg viewBox="0 0 320 200" className="h-auto w-full max-w-[280px]" fill="none" aria-hidden="true">
+        <g stroke="#A9C3DA" strokeWidth="2.4" strokeLinecap="round">
+          <path d="M16 100c14-56 28 56 42 0s28-80 42 0 28 40 42 0 28-64 42 0 28 30 42 0" opacity="0.95" />
+          <path d="M16 132c14-30 28 30 42 0s28-44 42 0 28 22 42 0 28-34 42 0 28 16 42 0" opacity="0.45" />
+          <path d="M16 68c14-22 28 22 42 0s28-30 42 0 28 16 42 0 28-24 42 0 28 12 42 0" opacity="0.3" />
+        </g>
+        <g fill="#F8F5EE">
+          <circle cx="58" cy="100" r="4" /><circle cx="142" cy="100" r="4" /><circle cx="226" cy="100" r="4" />
+        </g>
+        <g stroke="#F8F5EE" strokeWidth="2" opacity="0.6">
+          <path d="M16 170h288" strokeDasharray="4 8" />
+        </g>
+      </svg>
+    );
+  }
+  if (id === 'earth-listens') {
+    return (
+      <svg viewBox="0 0 320 200" className="h-auto w-full max-w-[280px]" fill="none" aria-hidden="true">
+        <g stroke="#A9C3DA" strokeWidth="2.4" strokeLinecap="round">
+          <circle cx="112" cy="100" r="46" />
+          <path d="M66 100h92M112 54c-20 18-20 74 0 92M112 54c20 18 20 74 0 92" opacity="0.7" />
+          <path d="M182 78c14 12 14 32 0 44" opacity="0.85" />
+          <path d="M202 62c24 20 24 56 0 76" opacity="0.6" />
+          <path d="M222 46c34 28 34 80 0 108" opacity="0.35" />
+        </g>
+        <g fill="#F8F5EE">
+          <circle cx="96" cy="86" r="4" /><circle cx="126" cy="112" r="3" /><circle cx="112" cy="100" r="2.5" />
+        </g>
+      </svg>
+    );
+  }
+  return (
+    <svg viewBox="0 0 320 200" className="h-auto w-full max-w-[280px]" fill="none" aria-hidden="true">
+      <g stroke="#A9C3DA" strokeWidth="2.4" strokeLinecap="round">
+        <path d="M112 18c-34 26 34 44 0 70s34 44 0 70 34 24 0 24" />
+        <path d="M208 18c34 26-34 44 0 70s-34 44 0 70-34 24 0 24" />
+        <path d="M118 40h84M110 70h92M118 100h84M110 130h92M118 160h84" opacity="0.6" />
+      </g>
+      <g fill="#F8F5EE">
+        <circle cx="160" cy="100" r="5" />
+      </g>
+    </svg>
+  );
+}
+
+function ProjectVisual({ project, className = '' }: { project: (typeof projects)[number]; className?: string }) {
   return (
     <div
-      className={`relative flex aspect-[16/9] items-center justify-center overflow-hidden border-b border-line bg-navy-900 ${className}`}
+      className={`relative flex aspect-[16/10] items-center justify-center overflow-hidden border-b-2 border-navy-900 bg-navy-900 px-8 ${className}`}
       aria-hidden="true"
     >
       <div
-        className="absolute inset-0 opacity-[0.18]"
+        className="absolute inset-0 opacity-[0.32]"
         style={{
           backgroundImage:
-            'linear-gradient(to right, rgba(248,245,238,0.5) 1px, transparent 1px), linear-gradient(to bottom, rgba(248,245,238,0.5) 1px, transparent 1px)',
-          backgroundSize: '44px 44px',
+            'linear-gradient(to right, rgba(248,245,238,0.16) 1px, transparent 1px), linear-gradient(to bottom, rgba(248,245,238,0.16) 1px, transparent 1px)',
+          backgroundSize: '34px 34px',
         }}
       />
-      <div className="absolute inset-0 bg-[radial-gradient(120%_120%_at_20%_10%,rgba(127,168,201,0.35),transparent_55%)]" />
-      <span className="relative font-display text-[clamp(2.4rem,6vw,3.6rem)] italic tracking-tight text-cream/85">
-        {monogram}
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_25%,rgba(169,195,218,0.22),transparent_62%)]" />
+      <div className="relative w-full">
+        <ProjectArt id={project.id} />
+      </div>
+      <span className="absolute left-3 top-3 rounded-full border-2 border-cream/40 px-2.5 py-1 font-display text-[10.5px] font-extrabold uppercase tracking-[0.14em] text-cream/85">
+        {project.monogram}
       </span>
-      {comingSoon ? (
-        <span className="absolute bottom-4 left-4 rounded-full border border-cream/25 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.14em] text-cream/70">
+      {project.comingSoon ? (
+        <span className="absolute bottom-3 left-3 rounded-full border-2 border-cream/40 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-cream/80">
           In progress
         </span>
       ) : null}
@@ -400,96 +496,86 @@ function ProjectVisual({ monogram, comingSoon, className = '' }: { monogram: str
   );
 }
 
-function Projects() {
+function ProjectCard({ project }: { project: (typeof projects)[number] }) {
+  const featured = Boolean(project.featured);
   return (
-    <section id="projects" className="border-b border-line">
-      <div className="mx-auto max-w-shell px-6 py-20 lg:py-28">
+    <article
+      className={`card flex h-full flex-col overflow-hidden shadow-hard transition-transform duration-200 hover:-translate-y-1 hover:shadow-hardLg ${
+        featured ? 'lg:grid lg:grid-cols-[0.92fr_1.08fr] lg:items-stretch' : ''
+      }`}
+    >
+      <ProjectVisual
+        project={project}
+        className={featured ? 'lg:aspect-auto lg:h-full lg:min-h-[340px] lg:border-b-0 lg:border-r-2' : ''}
+      />
+
+      <div className="flex flex-1 flex-col">
+        <div className="flex flex-1 flex-col p-6 sm:p-7">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="chip bg-mist">{project.index}</span>
+            <span className="chip chip-soft normal-case tracking-normal">{project.status}</span>
+          </div>
+          <h3 className="mt-3 font-serif text-[clamp(1.3rem,2vw,1.6rem)] font-extrabold leading-tight text-navy-900">{project.title}</h3>
+          <p className="mt-1.5 text-[12.5px] font-medium uppercase tracking-[0.08em] text-muted">{project.tagline}</p>
+          <p className="mt-3 text-[14.5px] leading-relaxed text-ink/75">{project.description}</p>
+          {project.detail ? <p className="mt-3 text-[14.5px] leading-relaxed text-ink/75">{project.detail}</p> : null}
+
+          {project.stack.length ? (
+            <div className="mt-4 flex flex-wrap gap-2">
+              {project.stack.map((item) => (
+                <span key={item} className="chip chip-soft normal-case tracking-normal">
+                  {item}
+                </span>
+              ))}
+            </div>
+          ) : null}
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2 border-t-2 border-navy-900/15 px-6 py-4">
+          {project.links.length ? (
+            project.links.map((link) =>
+              link.href ? (
+                <a key={link.label} href={link.href} target="_blank" rel="noreferrer noopener" className="link-pill">
+                  {link.label}
+                  <IconArrow className="h-3.5 w-3.5" />
+                </a>
+              ) : (
+                <span key={link.label} className="chip chip-soft normal-case tracking-normal">
+                  {link.label}: {link.note ?? 'coming soon'}
+                </span>
+              ),
+            )
+          ) : (
+            <span className="text-[13px] text-muted">Repository and write-up to follow when the project is ready.</span>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+}
+
+function Projects() {
+  const featured = projects.find((p) => p.featured);
+  const rest = projects.filter((p) => !p.featured);
+  return (
+    <section id="projects" className="sec">
+      <div className="shell">
         <Reveal>
-          <SectionHead
-            number="03"
-            title="Featured projects"
-            lead="Three projects so far: one finished course project, one hackathon concept, and one still being built. New work gets added here as it happens."
-          />
+          <SectionTitle lead="Three projects so far: one finished course project, one hackathon concept, and one still being built.">
+            Featured projects
+          </SectionTitle>
         </Reveal>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2">
-          {projects.map((project, index) => (
-            <Reveal
-              key={project.id}
-              delay={index * 60}
-              className={project.featured ? 'md:col-span-2' : undefined}
-            >
-              <article
-                className={`group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-cream transition duration-300 hover:-translate-y-1 hover:border-navy-900/25 hover:shadow-[0_24px_50px_-34px_rgba(10,26,47,0.55)] ${
-                  project.featured ? 'lg:grid lg:grid-cols-2 lg:items-stretch' : ''
-                }`}
-              >
-                <ProjectVisual
-                  monogram={project.monogram}
-                  comingSoon={project.comingSoon}
-                  className={project.featured ? 'lg:aspect-auto lg:h-full lg:min-h-[340px] lg:border-b-0 lg:border-r' : ''}
-                />
-                <div className="flex flex-1 flex-col p-6 lg:p-7">
-                  <div className="flex items-center justify-between gap-4">
-                    <span className="font-mono text-[11px] text-muted">{project.index}</span>
-                    <span
-                      className={`rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] ${
-                        project.comingSoon ? 'bg-navy-900/8 text-navy-800' : 'bg-mist/30 text-navy-800'
-                      }`}
-                    >
-                      {project.status}
-                    </span>
-                  </div>
-                  <h3 className="mt-4 font-display text-[clamp(1.35rem,2.4vw,1.7rem)] leading-tight">{project.title}</h3>
-                  <p className="mt-1.5 text-[13px] text-muted">{project.tagline}</p>
-                  <p className="mt-4 text-[14.5px] leading-relaxed text-ink/80">{project.description}</p>
-                  {project.detail ? (
-                    <p className="mt-3 text-[14.5px] leading-relaxed text-ink/70">{project.detail}</p>
-                  ) : null}
+        {featured ? (
+          <Reveal delay={60} className="mt-12">
+            <ProjectCard project={featured} />
+          </Reveal>
+        ) : null}
 
-                  {project.stack.length > 0 ? (
-                    <ul className="mt-5 flex flex-wrap gap-2">
-                      {project.stack.map((item) => (
-                        <li key={item} className="rounded-full border border-navy-900/12 px-3 py-1 text-[12px] text-ink/70">
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
-                  ) : null}
-
-                  <div className="mt-auto pt-6">
-                    {project.links.length > 0 ? (
-                      <div className="flex flex-col gap-2.5">
-                        {project.links.map((link) =>
-                          link.href ? (
-                            <div key={link.label} className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-                              <a
-                                href={link.href}
-                                target="_blank"
-                                rel="noreferrer noopener"
-                                className="inline-flex w-fit items-center gap-1.5 border-b border-navy-900/20 pb-0.5 text-[13.5px] font-medium transition-colors hover:border-navy-900"
-                              >
-                                {link.label}
-                                <IconArrow className="h-3.5 w-3.5" />
-                              </a>
-                              {link.note ? <span className="text-[11.5px] text-muted">{link.note}</span> : null}
-                            </div>
-                          ) : (
-                            <div key={link.label} className="flex flex-wrap items-center gap-2">
-                              <span className="text-[13.5px] text-muted">{link.label}</span>
-                              <span className="rounded-full bg-navy-900/6 px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.1em] text-muted">
-                                {link.note ?? 'Coming soon'}
-                              </span>
-                            </div>
-                          ),
-                        )}
-                      </div>
-                    ) : (
-                      <p className="text-[13px] text-muted">Repository and write-up to follow when the project is ready.</p>
-                    )}
-                  </div>
-                </div>
-              </article>
+        <div className="mt-6 grid gap-6 sm:grid-cols-2">
+          {rest.map((project, i) => (
+            <Reveal key={project.id} delay={80 + i * 60}>
+              <ProjectCard project={project} />
             </Reveal>
           ))}
         </div>
@@ -502,39 +588,37 @@ function Projects() {
 
 function Activities() {
   return (
-    <section id="activities" className="border-b border-line bg-sand/40">
-      <div className="mx-auto max-w-shell px-6 py-20 lg:py-28">
+    <section id="activities" className="sec bg-sand">
+      <div className="shell">
         <Reveal>
-          <SectionHead
-            number="04"
-            title="Experience and technical activities"
-            lead="Activities and learning experiences, not employment. Listed in the order they happened, most recent context first."
-          />
+          <SectionTitle lead="Activities and learning experiences, not employment. Most recent context first.">
+            Experience &amp; activities
+          </SectionTitle>
         </Reveal>
 
-        <ol className="mt-12 space-y-0">
-          {activities.map((activity, index) => (
-            <Reveal key={activity.title} delay={index * 50}>
-              <li className="grid gap-4 border-t border-line py-7 sm:grid-cols-[0.32fr_0.68fr] sm:gap-10">
+        <div className="mt-12 grid gap-5">
+          {activities.map((item, i) => (
+            <Reveal key={item.title} delay={i * 50}>
+              <article className="card grid gap-4 p-6 shadow-hard sm:grid-cols-[0.34fr_0.66fr] sm:items-start sm:p-7">
                 <div>
-                  <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">{activity.org}</p>
-                  {activity.role ? <p className="mt-1.5 text-[12.5px] text-muted/80">{activity.role}</p> : null}
+                  <p className="eyebrow text-muted">{item.role}</p>
+                  <p className="mt-2 font-serif text-[17px] font-extrabold leading-tight text-navy-900">{item.org}</p>
                 </div>
                 <div>
-                  <h3 className="font-display text-xl leading-snug">{activity.title}</h3>
+                  <h3 className="font-display text-[17px] font-bold uppercase tracking-[0.01em] text-navy-900">{item.title}</h3>
                   <ul className="mt-3 space-y-1.5 text-[14.5px] leading-relaxed text-ink/75">
-                    {activity.points.map((point) => (
-                      <li key={point} className="flex gap-3">
-                        <span aria-hidden="true" className="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-navy-800/40" />
+                    {item.points.map((point) => (
+                      <li key={point} className="flex gap-2.5">
+                        <span aria-hidden="true" className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-mist ring-1 ring-navy-900/40" />
                         <span>{point}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-              </li>
+              </article>
             </Reveal>
           ))}
-        </ol>
+        </div>
       </div>
     </section>
   );
@@ -544,23 +628,21 @@ function Activities() {
 
 function Achievements() {
   return (
-    <section id="achievements" className="border-b border-line">
-      <div className="mx-auto max-w-shell px-6 py-20 lg:py-28">
-        <div className="grid gap-12 lg:grid-cols-[0.34fr_0.66fr] lg:gap-16">
-          <Reveal>
-            <SectionHead number="05" title="Achievements and certifications" />
-          </Reveal>
-          <Reveal delay={80}>
-            <p className="max-w-2xl text-[15px] leading-relaxed text-muted">{achievementsNote}</p>
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              {achievements.map((item) => (
-                <div key={item.title} className="rounded-xl border border-dashed border-line bg-white/40 p-5">
-                  <p className="text-[14px] font-medium">{item.title}</p>
-                  <p className="mt-2 font-mono text-[10.5px] uppercase tracking-[0.12em] text-muted">{item.status}</p>
-                </div>
-              ))}
-            </div>
-          </Reveal>
+    <section id="achievements" className="sec">
+      <div className="shell">
+        <Reveal>
+          <SectionTitle lead={achievementsNote}>Achievements</SectionTitle>
+        </Reveal>
+
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {achievements.map((item, i) => (
+            <Reveal key={item.title} delay={i * 50}>
+              <div className="flex h-full flex-col justify-between gap-4 rounded-2xl border-2 border-dashed border-navy-900/45 bg-white p-5">
+                <h3 className="font-serif text-[16.5px] font-extrabold leading-tight text-navy-900">{item.title}</h3>
+                <span className="chip chip-soft w-fit normal-case tracking-normal">{item.status}</span>
+              </div>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>
@@ -571,31 +653,36 @@ function Achievements() {
 
 function Education() {
   return (
-    <section id="education" className="border-b border-line bg-sand/40">
-      <div className="mx-auto max-w-shell px-6 py-20 lg:py-28">
-        <div className="grid gap-12 lg:grid-cols-[0.34fr_0.66fr] lg:gap-16">
-          <Reveal>
-            <SectionHead number="06" title="Education" />
-          </Reveal>
-          <Reveal delay={80}>
-            <div className="relative border-l border-line pl-7">
-              <span aria-hidden="true" className="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-navy-900" />
-              <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted">{education.level}</p>
-              <h3 className="mt-2 font-display text-2xl">{education.institution}</h3>
-              <p className="mt-1 text-[14.5px] text-ink/75">
-                {education.degree} · {education.place}
-              </p>
-              <ul className="mt-4 space-y-1.5 text-[14.5px] leading-relaxed text-ink/70">
+    <section id="education" className="sec bg-sand">
+      <div className="shell">
+        <Reveal>
+          <SectionTitle lead="No graduation date and no GPA on this page: both are still ahead.">Education</SectionTitle>
+        </Reveal>
+
+        <Reveal delay={60}>
+          <div className="card mx-auto mt-12 grid max-w-4xl gap-6 p-6 shadow-hard sm:p-8 md:grid-cols-[0.42fr_0.58fr] md:items-start">
+            <div>
+              <span className="inline-flex -rotate-3 items-center rounded-xl border-2 border-navy-900 bg-mist px-3 py-2 font-display text-[12px] font-extrabold uppercase leading-tight tracking-[0.08em] text-navy-900 shadow-hardSm">
+                {education.level}
+              </span>
+              <p className="mt-5 eyebrow text-muted">Institution</p>
+              <h3 className="mt-2 font-serif text-[22px] font-extrabold leading-tight text-navy-900">{education.institution}</h3>
+              <p className="mt-1 text-[14px] text-ink/70">{education.place}</p>
+            </div>
+            <div>
+              <p className="eyebrow text-muted">Degree</p>
+              <p className="mt-2 font-display text-[16px] font-bold uppercase tracking-[0.02em] text-navy-900">{education.degree}</p>
+              <ul className="mt-4 space-y-2 text-[14.5px] leading-relaxed text-ink/75">
                 {education.points.map((point) => (
-                  <li key={point} className="flex gap-3">
-                    <span aria-hidden="true" className="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-navy-800/40" />
+                  <li key={point} className="flex gap-2.5">
+                    <span aria-hidden="true" className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-mist ring-1 ring-navy-900/40" />
                     <span>{point}</span>
                   </li>
                 ))}
               </ul>
             </div>
-          </Reveal>
-        </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
@@ -605,18 +692,19 @@ function Education() {
 
 function Interests() {
   return (
-    <section id="interests" className="border-b border-line">
-      <div className="mx-auto max-w-shell px-6 py-20 lg:py-28">
+    <section id="interests" className="sec">
+      <div className="shell">
         <Reveal>
-          <SectionHead number="07" title="Areas of interest" lead={interestsNote} />
+          <SectionTitle lead={interestsNote}>Areas of interest</SectionTitle>
         </Reveal>
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {interests.map((interest, index) => (
-            <Reveal key={interest.title} delay={index * 40}>
-              <div className="group h-full rounded-xl border border-line bg-cream p-5 transition-colors hover:border-navy-900/25 hover:bg-white/70">
-                <p className="font-mono text-[10.5px] text-muted">{String(index + 1).padStart(2, '0')}</p>
-                <h3 className="mt-3 font-display text-lg leading-snug">{interest.title}</h3>
-                <p className="mt-2 text-[13.5px] leading-relaxed text-muted">{interest.blurb}</p>
+
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {interests.map((interest, i) => (
+            <Reveal key={interest.title} delay={i * 40}>
+              <div className="card h-full p-5 shadow-hardSm transition-transform duration-200 hover:-translate-y-1">
+                <span className="eyebrow text-muted">{String(i + 1).padStart(2, '0')}</span>
+                <h3 className="mt-2 font-serif text-[18px] font-extrabold leading-tight text-navy-900">{interest.title}</h3>
+                <p className="mt-2 text-[14px] leading-relaxed text-ink/70">{interest.blurb}</p>
               </div>
             </Reveal>
           ))}
@@ -628,110 +716,89 @@ function Interests() {
 
 /* --------------------------------------------------------------- contact */
 
+const CONTACT_ROWS = [
+  { label: 'LinkedIn', value: 'Nesma Nassar', href: contact.linkedin, icon: <IconLinkedIn className="h-4 w-4" />, external: true },
+  { label: 'GitHub', value: 'nesma-nassar', href: contact.github, icon: <IconGitHub className="h-4 w-4" />, external: true },
+  { label: 'Personal · primary', value: contact.primaryEmail, href: `mailto:${contact.primaryEmail}`, icon: <IconMail className="h-4 w-4" />, external: false },
+  { label: 'University · academic', value: contact.academicEmail, href: `mailto:${contact.academicEmail}`, icon: <IconMail className="h-4 w-4" />, external: false },
+];
+
 function Contact() {
   const [name, setName] = useState('');
   const [message, setMessage] = useState('');
-  const [prepared, setPrepared] = useState(false);
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const subject = encodeURIComponent(`Portfolio message from ${name.trim() || 'a visitor'}`);
-    const body = encodeURIComponent(`${message.trim()}\n\n${name.trim() ? `From: ${name.trim()}` : ''}`);
-    window.location.href = `mailto:${contact.primaryEmail}?subject=${subject}&body=${body}`;
-    setPrepared(true);
+    const subject = name ? `Hello from ${name}` : 'Hello from your portfolio';
+    const body = message || '';
+    window.location.href = `mailto:${contact.primaryEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   }
 
   return (
-    <section id="contact" className="bg-navy-900 text-cream">
-      <div className="mx-auto max-w-shell px-6 py-20 lg:py-28">
-        <div className="grid gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
+    <section id="contact" className="relative overflow-hidden bg-navy-900 py-16 text-cream sm:py-20">
+      <div className="shell grid gap-10 lg:grid-cols-[1fr_0.92fr] lg:items-start">
+        <div>
           <Reveal>
-            <p className="font-mono text-[11px] uppercase tracking-kicker text-mist">08</p>
-            <h2 className="mt-3 font-display text-[clamp(1.9rem,3.4vw,2.9rem)] leading-[1.1]">Get in touch</h2>
-            <p className="mt-5 max-w-lg text-[15px] leading-relaxed text-cream/75">{contact.blurb}</p>
-
-            <div className="mt-9 space-y-3">
-              <a
-                href={`mailto:${contact.primaryEmail}`}
-                className="group flex items-center justify-between gap-4 rounded-xl border border-cream/15 px-5 py-4 transition-colors hover:border-cream/40 hover:bg-cream/5"
-              >
-                <span>
-                  <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-mist/80">Personal · primary</span>
-                  <span className="mt-1 block text-[15px]">{contact.primaryEmail}</span>
-                </span>
-                <IconArrow className="h-4 w-4 shrink-0 text-cream/50 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
-              <a
-                href={`mailto:${contact.academicEmail}`}
-                className="group flex items-center justify-between gap-4 rounded-xl border border-cream/15 px-5 py-4 transition-colors hover:border-cream/40 hover:bg-cream/5"
-              >
-                <span>
-                  <span className="block font-mono text-[10px] uppercase tracking-[0.14em] text-mist/80">University · academic</span>
-                  <span className="mt-1 block break-all text-[15px]">{contact.academicEmail}</span>
-                </span>
-                <IconArrow className="h-4 w-4 shrink-0 text-cream/50 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
-            </div>
-
-            <div className="mt-7 flex flex-wrap items-center gap-5 text-[13.5px] text-cream/70">
-              <a href={contact.linkedin} target="_blank" rel="noreferrer noopener" className="flex items-center gap-2 hover:text-cream">
-                <IconLinkedIn className="h-4 w-4" /> LinkedIn
-              </a>
-              <a href={contact.github} target="_blank" rel="noreferrer noopener" className="flex items-center gap-2 hover:text-cream">
-                <IconGitHub className="h-4 w-4" /> GitHub
-              </a>
-            </div>
+            <p className="eyebrow text-mist">Contact</p>
+            <h2 className="mt-3 font-serif text-[clamp(2.1rem,4.6vw,3.3rem)] font-extrabold leading-[1.02] text-cream">
+              Get in touch
+            </h2>
+            <p className="mt-4 max-w-md text-[15.5px] leading-relaxed text-cream/70">{contact.blurb}</p>
           </Reveal>
 
-          <Reveal delay={100}>
-            <form onSubmit={handleSubmit} className="rounded-2xl border border-cream/15 bg-cream/5 p-6">
-              <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-mist/80">Write a message</p>
-              <div className="mt-5 space-y-4">
-                <div>
-                  <label htmlFor="contact-name" className="block text-[12.5px] text-cream/70">
-                    Your name
-                  </label>
-                  <input
-                    id="contact-name"
-                    name="name"
-                    type="text"
-                    value={name}
-                    onChange={(event) => setName(event.target.value)}
-                    autoComplete="name"
-                    className="mt-1.5 w-full rounded-lg border border-cream/20 bg-navy-950/40 px-3.5 py-2.5 text-[14px] text-cream placeholder:text-cream/30 focus:border-mist focus:outline-none"
-                    placeholder="Name"
-                  />
-                </div>
-                <div>
-                  <label htmlFor="contact-message" className="block text-[12.5px] text-cream/70">
-                    Message
-                  </label>
-                  <textarea
-                    id="contact-message"
-                    name="message"
-                    rows={5}
-                    required
-                    value={message}
-                    onChange={(event) => setMessage(event.target.value)}
-                    className="mt-1.5 w-full resize-y rounded-lg border border-cream/20 bg-navy-950/40 px-3.5 py-2.5 text-[14px] text-cream placeholder:text-cream/30 focus:border-mist focus:outline-none"
-                    placeholder="What would you like to talk about?"
-                  />
-                </div>
-              </div>
-              <button
-                type="submit"
-                className="mt-5 w-full rounded-full bg-cream px-6 py-3 text-[14px] font-medium text-navy-900 transition-colors hover:bg-white"
-              >
-                Open in my email app
-              </button>
-              <p className="mt-3 text-[12px] leading-relaxed text-cream/50" aria-live="polite">
-                {prepared
-                  ? 'Your email app should be open with the message ready. If nothing happened, write to the address on the left.'
-                  : 'This form has no server behind it: it opens your email app with the message written and addressed. Nothing is stored here.'}
-              </p>
-            </form>
-          </Reveal>
+          <div className="mt-8 grid gap-3">
+            {CONTACT_ROWS.map((row, i) => (
+              <Reveal key={row.label} delay={i * 50}>
+                <a
+                  href={row.href}
+                  {...(row.external ? { target: '_blank', rel: 'noreferrer noopener' } : {})}
+                  className="group flex items-center gap-3 rounded-xl border-2 border-navy-950 bg-cream px-3.5 py-3 text-navy-900 shadow-deepSm transition-transform hover:-translate-y-0.5"
+                >
+                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border-2 border-navy-900 bg-mist">{row.icon}</span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-muted">{row.label}</span>
+                    <span className="mt-0.5 block truncate text-[14px] font-semibold">{row.value}</span>
+                  </span>
+                  <IconArrow className="h-4 w-4 shrink-0 text-navy-900/40 transition-transform group-hover:-translate-y-0.5 group-hover:text-navy-900" />
+                </a>
+              </Reveal>
+            ))}
+          </div>
         </div>
+
+        <Reveal delay={120}>
+          <form onSubmit={onSubmit} className="rounded-2xl border-2 border-navy-950 bg-cream p-6 text-navy-900 shadow-deep">
+            <p className="eyebrow text-muted">Write a message</p>
+            <div className="mt-5 grid gap-4">
+              <label className="block">
+                <span className="text-[12px] font-bold uppercase tracking-[0.14em] text-muted">Your name</span>
+                <input
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
+                  placeholder="Name"
+                  className="mt-1.5 w-full rounded-lg border-2 border-navy-900/25 bg-white px-3 py-2.5 text-[14.5px] outline-none transition-colors placeholder:text-muted/60 focus:border-navy-900"
+                />
+              </label>
+              <label className="block">
+                <span className="text-[12px] font-bold uppercase tracking-[0.14em] text-muted">Message</span>
+                <textarea
+                  value={message}
+                  onChange={(e) => setMessage(e.target.value)}
+                  rows={5}
+                  placeholder="What would you like to talk about?"
+                  className="mt-1.5 w-full resize-y rounded-lg border-2 border-navy-900/25 bg-white px-3 py-2.5 text-[14.5px] outline-none transition-colors placeholder:text-muted/60 focus:border-navy-900"
+                />
+              </label>
+              <button type="submit" className="btn btn-primary w-full">
+                Open in my email app
+                <IconArrow className="h-4 w-4" />
+              </button>
+              <p className="text-[12.5px] leading-relaxed text-muted">
+                This form has no server behind it: it opens your email app with the message written and addressed. Nothing is stored here.
+              </p>
+            </div>
+          </form>
+        </Reveal>
       </div>
     </section>
   );
@@ -741,13 +808,15 @@ function Contact() {
 
 function Footer() {
   return (
-    <footer className="bg-navy-950 text-cream/60">
-      <div className="mx-auto flex max-w-shell flex-col gap-4 px-6 py-8 text-[12.5px] sm:flex-row sm:items-center sm:justify-between">
-        <p>© 2026 {profile.fullName}</p>
-        <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-cream/40">Built with React, TypeScript and Tailwind</p>
-        <a href="#top" className="underline-sweep w-fit text-cream/70 hover:text-cream">
-          Back to top
-        </a>
+    <footer className="bg-cream">
+      <div className="shell flex flex-col gap-3 border-t-2 border-dashed border-navy-900/25 py-7 text-[12.5px] text-muted sm:flex-row sm:items-center sm:justify-between">
+        <p>© {new Date().getFullYear()} Nesma Mohamed Abdellatif</p>
+        <div className="flex items-center gap-4">
+          <p className="uppercase tracking-[0.14em]">Built with React, TypeScript and Tailwind</p>
+          <a href="#top" className="font-bold text-navy-900 underline underline-offset-4">
+            Back to top ↑
+          </a>
+        </div>
       </div>
     </footer>
   );
@@ -759,16 +828,17 @@ export default function App() {
   return (
     <>
       <a
-        href="#main"
-        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-navy-900 focus:px-4 focus:py-2 focus:text-sm focus:text-cream"
+        href="#about"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-cream focus:px-4 focus:py-2 focus:text-navy-900"
       >
         Skip to content
       </a>
       <SiteNav />
-      <main id="main">
+      <main>
         <Hero />
         <About />
         <Skills />
+        <CutBand />
         <Projects />
         <Activities />
         <Achievements />
