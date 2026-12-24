@@ -30,6 +30,7 @@ export type Activity = {
   title: string;
   org: string;
   role?: string;
+  date?: string;
   points: string[];
 };
 
@@ -63,7 +64,7 @@ export const nav: NavItem[] = [
 
 export const about: string[] = [
   'I’m in my second year of a Computer Science degree at Innovation University in Egypt. Most of what I know has come from following coursework further than it strictly asked: reading past the topic, rebuilding things to see how they work, and working with other people on projects that have a deadline.',
-  'Software development is where I spend most of my time, but my curiosity does not stay in one lane. I have taken part in technical bootcamps and hackathons, including the NASA Space Apps Challenge with the Ctrl+Earth team, AI activities with the Microsoft Student Club, an LLMs bootcamp, and a robotics bootcamp run with IEEE at my university. Bioinformatics interests me because it sits where computing meets biology, and large language models because they are still being worked out in public.',
+  'Software development is where I spend most of my time, but my curiosity does not stay in one lane. I have taken part in technical bootcamps and hackathons, including the NASA Space Apps Challenge with the Ctrl+Earth team, AI activities with the Microsoft Student Club, an LLMs bootcamp, and the IEEE line-follower robotics bootcamp and competition at my university, which I helped organise. Bioinformatics interests me because it sits where computing meets biology, and large language models because they are still being worked out in public.',
   'What I want from the next few years is to learn in rooms I have not been in yet: international programmes, internships, research groups, and teams building technology that reaches the people usually left out of it.',
 ];
 
@@ -148,9 +149,40 @@ export const projects: Project[] = [
 
 export const activities: Activity[] = [
   {
+    title: '3rd Course Project Fair',
+    org: 'Innovation University · Faculty of Computers and Information Technology (FCIT)',
+    role: 'Presenter',
+    date: '22 December 2026',
+    points: ['Presented a project at the 3rd Course Project Fair.'],
+  },
+  {
+    title: '2-Day LLMs Engineering Bootcamp: From Foundations to Deployment',
+    org: 'Microsoft Learn Student Ambassador · Microsoft Student Clubs, AOU',
+    role: 'Participant',
+    date: '8 September 2026',
+    points: ['LLM architecture', 'Supervised fine-tuning (SFT)', 'Reinforcement learning (RL)', 'Serving with vLLM'],
+  },
+  {
+    title: 'IEEE Line Follower Robotics Bootcamp & Competition 2026',
+    org: 'IEEE Innovation University SB Embedded Systems Club',
+    role: 'Organization Team Member · Executive Committee Member',
+    date: '16–19 August 2026',
+    points: ['Line-follower robotics bootcamp and competition at FCIT, Innovation University.'],
+  },
+  {
+    title: 'IEEE STEP 2026',
+    org: 'IEEE Young Professionals Egypt Section · IEEE Innovation University Student Branch',
+    role: 'Certificate of Appreciation',
+    date: '2026',
+    points: [
+      'For outstanding efforts and valuable contribution to the university community.',
+      'Signed by the Dean, Prof. Lamiaa Elrefaei.',
+    ],
+  },
+  {
     title: 'NASA Space Apps Challenge 2026',
     org: 'Team Ctrl+Earth',
-    role: 'Participant',
+    role: 'Galactic Problem Solver',
     points: [
       'Worked on Earth Listens, an accessibility-focused concept for NASA Earth science data.',
       'Focus areas: accessibility, Earth science data, and voice-based interaction.',
@@ -163,23 +195,6 @@ export const activities: Activity[] = [
     points: ['Took part in AI-related student activities and sessions run by the club.'],
   },
   {
-    title: 'Large Language Models Bootcamp',
-    org: 'Microsoft Student Club · AOU',
-    role: 'Participant',
-    points: [
-      'Transformers and attention.',
-      'Building applications with large language models.',
-      'Fine-tuning and supervised fine-tuning concepts.',
-      'Deployment concepts for LLM applications.',
-    ],
-  },
-  {
-    title: 'Robotics Bootcamp',
-    org: 'IEEE · Innovation University',
-    role: 'Participant',
-    points: ['Took part in a robotics bootcamp organised with IEEE at Innovation University.'],
-  },
-  {
     title: 'University technical activities',
     org: 'Innovation University',
     role: 'Participant',
@@ -188,13 +203,13 @@ export const activities: Activity[] = [
 ];
 
 export const achievementsNote =
-  'Certificates and awards are listed here only once they exist. The slots below are ready for files as they are issued, and nothing has been written in that has not happened.';
+  'Every entry here is backed by a certificate. Nothing is listed that has not happened.';
 
 export const achievements: { title: string; status: string }[] = [
-  { title: 'Bootcamp certificates', status: 'To be added' },
+  { title: 'Bootcamp certificates', status: 'LLMs Engineering · IEEE robotics' },
   { title: 'Hackathon participation', status: 'NASA Space Apps 2026' },
-  { title: 'Workshops and training programmes', status: 'To be added' },
-  { title: 'Academic achievements', status: 'To be added' },
+  { title: 'Recognition', status: 'IEEE STEP 2026 Certificate of Appreciation' },
+  { title: 'Project presentations', status: '3rd Course Project Fair' },
 ];
 
 export const education = {

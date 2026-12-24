@@ -272,13 +272,21 @@ function Hero() {
           </Reveal>
         </div>
 
-        <Reveal delay={160} className="hidden justify-self-end sm:block">
-          <div className="relative">
-            <HeroDoodle />
-            <span className="absolute -left-2 top-4 -rotate-6 rounded-full border-2 border-plum-950 bg-paper px-3 py-1.5 text-[11px] font-bold text-plum-900 shadow-deepSm">
+        <Reveal delay={160} className="justify-self-center sm:justify-self-end">
+          <div className="relative w-[210px] sm:w-[240px] lg:w-[clamp(250px,24vw,300px)]">
+            <div className="-rotate-2 overflow-hidden rounded-2xl border-2 border-plum-950 bg-paper shadow-deepLg">
+              <img
+                src="portrait.jpg"
+                alt="Nesma Mohamed Abdellatif"
+                width={800}
+                height={1000}
+                className="block w-full"
+              />
+            </div>
+            <span className="absolute -left-3 top-5 -rotate-6 rounded-full border-2 border-plum-950 bg-paper px-3 py-1.5 text-[11px] font-bold text-plum-900 shadow-deepSm">
               Still learning
             </span>
-            <span className="absolute bottom-6 right-2 rotate-3 rounded-full border-2 border-plum-950 bg-apricot px-3 py-1.5 text-[11px] font-bold text-plum-900 shadow-deepSm">
+            <span className="absolute -bottom-3 right-1 rotate-3 rounded-full border-2 border-plum-950 bg-apricot px-3 py-1.5 text-[11px] font-bold text-plum-900 shadow-deepSm">
               Building things
             </span>
           </div>
@@ -608,6 +616,9 @@ function Activities() {
               <article className="card grid gap-4 p-6 shadow-hard sm:grid-cols-[0.34fr_0.66fr] sm:items-start sm:p-7">
                 <div>
                   <p className="eyebrow text-muted">{item.role}</p>
+                  {item.date && (
+                    <p className="mt-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-plum-700">{item.date}</p>
+                  )}
                   <p className="mt-2 font-serif text-[17px] font-extrabold leading-tight text-plum-900">{item.org}</p>
                 </div>
                 <div>
