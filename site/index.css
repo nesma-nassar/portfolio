@@ -10,12 +10,12 @@
     html { scroll-behavior: auto; }
   }
   body {
-    @apply bg-cream font-sans text-ink antialiased;
+    @apply bg-paper font-sans text-ink antialiased;
     text-rendering: optimizeLegibility;
   }
   section[id] { scroll-margin-top: 76px; }
-  ::selection { @apply bg-mist text-navy-900; }
-  :focus-visible { outline: 2px solid #7FA8C9; outline-offset: 3px; border-radius: 4px; }
+  ::selection { @apply bg-apricot text-plum-900; }
+  :focus-visible { outline: 2px solid #FF8A5C; outline-offset: 3px; border-radius: 4px; }
 }
 
 @layer components {
@@ -38,34 +38,34 @@
     content: '';
     position: absolute;
     inset: 0.1em -0.12em 0.02em -0.12em;
-    background: #DCD5C3;
+    background: #D9D2E2;
     border-radius: 12px 22px 10px 26px;
     transform: rotate(-1.2deg) skewX(-4deg);
     z-index: -1;
   }
 
-  .card { @apply rounded-2xl border-2 border-navy-900 bg-white; }
+  .card { @apply rounded-2xl border-2 border-plum-900 bg-white; }
 
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-navy-900 px-5 py-3 text-[15px] font-bold leading-none shadow-hardSm transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:shadow-hard active:translate-x-0 active:translate-y-0 active:shadow-none;
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-plum-900 px-5 py-3 text-[15px] font-bold leading-none shadow-hardSm transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:shadow-hard active:translate-x-0 active:translate-y-0 active:shadow-none;
   }
-  .btn-primary { @apply bg-mist text-navy-900; }
-  .btn-light { @apply bg-cream text-navy-900; }
-  .btn-dark { @apply bg-navy-900 text-cream shadow-deepSm hover:shadow-deep; }
+  .btn-primary { @apply bg-apricot text-plum-900; }
+  .btn-light { @apply bg-paper text-plum-900; }
+  .btn-dark { @apply bg-plum-900 text-paper shadow-deepSm hover:shadow-deep; }
 
   .btn-onDark {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-cream px-5 py-3 text-[15px] font-bold leading-none transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px];
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-paper px-5 py-3 text-[15px] font-bold leading-none transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px];
     box-shadow: 3px 4px 0 0 #050E1A;
   }
   .btn-onDark:hover { box-shadow: 6px 7px 0 0 #050E1A; }
 
   .chip {
-    @apply inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-navy-900 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em];
+    @apply inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-plum-900 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em];
   }
-  .chip-soft { @apply border-navy-900/25 text-navy-800/80; }
+  .chip-soft { @apply border-plum-900/25 text-plum-800/80; }
 
   .link-pill {
-    @apply inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-navy-900 bg-white px-3 py-1 text-[12px] font-bold transition-colors hover:bg-mist;
+    @apply inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-plum-900 bg-white px-3 py-1 text-[12px] font-bold transition-colors hover:bg-apricot;
   }
 
   .reveal {
@@ -80,6 +80,6 @@
   }
 
   .dropcap::first-letter {
-    @apply float-left mr-3 mt-1 font-serif text-[3.2rem] font-extrabold leading-[0.78] text-navy-900;
+    @apply float-left mr-3 mt-1 font-serif text-[3.2rem] font-extrabold leading-[0.78] text-plum-900;
   }
 }
